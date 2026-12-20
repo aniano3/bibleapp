@@ -1,0 +1,6 @@
+{
+  "name": "Bibel",
+  "description": "Offline Bibel-, Predigt-, Traum- & Geistliches Journal mit Volltextsuche, Kanzelmodus sowie JSON-, HTML-, PDF- und PNG-Import & Export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

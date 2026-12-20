@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "562094217356",
+    "project_id": "meineapps-4a248",
+    "storage_bucket": "meineapps-4a248.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562094217356:android:3d0b7f43b7b109fb7843a9",
+        "android_client_info": {
+          "package_name": "com.aistudio.sanctuary.krmvqx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "562094217356-ta1rf9e6f492btqfp7f70fb00idg3kks.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGsfvJEZOyNVUmnJ9ycRNvF3F05WMq8eA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "562094217356-ta1rf9e6f492btqfp7f70fb00idg3kks.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562094217356:android:d6caca6422f6801c7843a9",
+        "android_client_info": {
+          "package_name": "com.aistudio.taskflow.m8p2qv"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "562094217356-3q1rev4i838sorhiqog4uqaf5s6h486p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.taskflow.m8p2qv",
+            "certificate_hash": "518a669f9e6d7dca543a0c13a930f44fb0cb2b38"
+          }
+        },
+        {
+          "client_id": "562094217356-ta1rf9e6f492btqfp7f70fb00idg3kks.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGsfvJEZOyNVUmnJ9ycRNvF3F05WMq8eA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "562094217356-ta1rf9e6f492btqfp7f70fb00idg3kks.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562094217356:android:22c464d7c35556897843a9",
+        "android_client_info": {
+          "package_name": "com.aistudio.taskflow.x4k9mn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "562094217356-ta1rf9e6f492btqfp7f70fb00idg3kks.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGsfvJEZOyNVUmnJ9ycRNvF3F05WMq8eA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "562094217356-ta1rf9e6f492btqfp7f70fb00idg3kks.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

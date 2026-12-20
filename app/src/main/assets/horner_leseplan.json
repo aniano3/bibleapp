@@ -1,0 +1,37 @@
+{
+  "name": "Horner Leseplan",
+  "books": {
+    "1.Mo": 50, "2.Mo": 40, "3.Mo": 27, "4.Mo": 36, "5.Mo": 34,
+    "Mt": 28, "Jos": 24, "Ri": 21, "Rt": 4, "Esr": 10, "Neh": 13, "Est": 10,
+    "Mk": 16, "1.Sam": 31, "2.Sam": 24, "1.Kön": 22, "2.Kön": 25, "1.Chr": 29, "2.Chr": 36,
+    "Lk": 24, "Hi": 42, "Pred": 12, "Hld": 8, "Kla": 5, "Joh": 21,
+    "Apg": 28, "Röm": 16, "Hebr": 13, "Spr": 31,
+    "1.Kor": 16, "2.Kor": 13, "Gal": 6, "Eph": 6, "Phil": 4, "Kol": 4,
+    "Jes": 66, "Jer": 52, "Hes": 48, "Dan": 12,
+    "1.Thess": 5, "2.Thess": 3, "1.Tim": 6, "2.Tim": 4, "Tit": 3, "Phlm": 1,
+    "Hos": 14, "Jo": 3, "Am": 9, "Ob": 1, "Jon": 4, "Mi": 7, "Nah": 3, "Hab": 3, "Zef": 3, "Hag": 2, "Sach": 14, "Mal": 4,
+    "Jak": 5, "1.Petr": 5, "2.Petr": 3, "Jud": 1,
+    "1.Joh": 5, "2.Joh": 1, "3.Joh": 1, "Offb": 22
+  },
+  "sessions": [
+    ["1.Mo", "2.Mo", "3.Mo", "4.Mo", "5.Mo"],
+    ["Mt"],
+    ["Jos", "Ri", "Rt", "Esr", "Neh", "Est"],
+    ["Mk"],
+    ["1.Sam", "2.Sam", "1.Kön", "2.Kön", "1.Chr", "2.Chr"],
+    ["Lk"],
+    ["Hi", "Pred", "Hld", "Kla"],
+    ["Joh"],
+    ["Psalmen_ohne_119"],
+    ["Apg"],
+    ["Psalm_119"],
+    ["Röm", "Hebr"],
+    ["Spr"],
+    ["1.Kor", "2.Kor", "Gal", "Eph", "Phil", "Kol"],
+    ["Jes", "Jer", "Hes", "Dan"],
+    ["1.Thess", "2.Thess", "1.Tim", "2.Tim", "Tit", "Phlm"],
+    ["Hos", "Jo", "Am", "Ob", "Jon", "Mi", "Nah", "Hab", "Zef", "Hag", "Sach", "Mal"],
+    ["Jak", "1.Petr", "2.Petr", "Jud"],
+    ["1.Joh", "2.Joh", "3.Joh", "Offb"]
+  ]
+}

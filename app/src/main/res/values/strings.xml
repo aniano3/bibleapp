@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Bibel</string>
+    <string name="app_subtitle">Bibel, Predigt &amp; Geistliches Journal</string>
+    <string name="nav_home">Start</string>
+    <string name="nav_bible">Bibel</string>
+    <string name="nav_dreams">Träume</string>
+    <string name="nav_sermons">Predigten</string>
+    <string name="nav_visions">Gesichte</string>
+    <string name="nav_collections">Sammlungen</string>
+    <string name="nav_people">Personen</string>
+    <string name="nav_calendar">Chronik</string>
+    <string name="action_new">Neu</string>
+    <string name="action_setup">Setup</string>
+    <string name="action_import_export">Daten</string>
+    <string name="action_theme_toggle">Design wechseln</string>
+    <string name="action_search_placeholder">Suchen (Text, Bibelstelle, Person, Symbol …)</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_back">Zurück</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_edit">Bearbeiten</string>
+    <string name="action_copy">Kopieren</string>
+    <string name="action_print_pdf">PDF</string>
+    <string name="action_export_png">PNG</string>
+    <string name="action_pulpit">Kanzel</string>
+    <string name="action_close">Schließen</string>
+    <string name="cd_brand_logo">Bibel Startseite</string>
+    <string name="cd_scroll_top">Nach oben scrollen</string>
+    <string name="cd_pin_toggle">Anheften umschalten</string>
+    <string name="widget_verse_label">Bibelvers</string>
+    <string name="widget_verse_description">Tagesvers, Zufallsvers oder gespeicherter Bibelvers im anpassbaren Glas-Design.</string>
+    <string name="widget_quick_label">Bibel Schnellnotiz</string>
+    <string name="widget_quick_description">Direkte Homescreen-Aktionen für neue Träume, Eindrücke, Predigten, Bibel und mehr.</string>
+    <string name="widget_library_label">Bibel Zuletzt &amp; Merkliste</string>
+    <string name="widget_library_description">Zuletzt gelesene Einträge, angeheftete Notizen, eBooks und Predigten direkt öffnen.</string>
+</resources>
